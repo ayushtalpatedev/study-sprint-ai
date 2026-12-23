@@ -45,12 +45,7 @@ public class AuthController {
                 .body(ApiResponse.okMessage("Account created. Please check your email to verify your account before signing in."));
     }
 
-    @GetMapping("/verify-email")
-    @Operation(summary = "Verify user email using single-use token")
-    public ResponseEntity<ApiResponse<Void>> verifyEmail(@RequestParam("token") String token) {
-        authService.verifyEmail(token);
-        return ResponseEntity.ok(ApiResponse.okMessage("Email verified successfully. You can now sign in."));
-    }
+
 
     @PostMapping("/login")
     @Operation(summary = "Authenticate verified user and set HttpOnly JWT cookie")

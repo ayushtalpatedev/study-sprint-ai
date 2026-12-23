@@ -1,0 +1,6 @@
+com\studysprint\ai\service\AiRescheduleServiceTest.class
+com\studysprint\ai\service\AuthServiceTest.class
+com\studysprint\ai\service\AvailabilityServiceTest.class
+com\studysprint\ai\util\DailyActivityAndStreakTest.class
+com\studysprint\ai\security\SecurityIntegrationTest.class
+com\studysprint\ai\ai\AiOutputValidatorTest.class

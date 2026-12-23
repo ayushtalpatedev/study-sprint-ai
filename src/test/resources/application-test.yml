@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:studysprint_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  ai:
+    google:
+      genai:
+        api-key: "test-placeholder-key-not-used"
+
+app:
+  jwt:
+    secret: dGhpc2lzYXRlc3RzZWNyZXRrZXlmb3JzdHVkeXNwcmludGFpYmFja2VuZDIwMjZzdHJvbmc=
+    expiration-ms: 3600000
+    cookie-secure: false
+    cookie-same-site: Lax
+  mail:
+    enabled: false
+  frontend-url: http://localhost:5173
+  cors:
+    allowed-origins: http://localhost:5173

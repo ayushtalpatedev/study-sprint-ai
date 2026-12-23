@@ -1,0 +1,21 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+app:
+  jwt:
+    cookie-secure: false
+    cookie-same-site: Lax
+  mail:
+    enabled: ${MAIL_ENABLED:false}
+
+logging:
+  level:
+    root: INFO
+    com.studysprint.ai: DEBUG
+    com.studysprint.ai.security: TRACE
+    com.studysprint.ai.service.AuthService: DEBUG
+    org.springframework.security: TRACE
+    org.springframework.web: DEBUG

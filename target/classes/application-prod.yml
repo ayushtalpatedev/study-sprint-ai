@@ -1,0 +1,17 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+app:
+  jwt:
+    cookie-secure: true
+    cookie-same-site: ${JWT_COOKIE_SAME_SITE:None}
+  mail:
+    enabled: ${MAIL_ENABLED:true}
+
+logging:
+  level:
+    root: WARN
+    com.studysprint.ai: INFO

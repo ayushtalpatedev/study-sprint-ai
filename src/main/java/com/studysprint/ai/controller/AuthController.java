@@ -28,14 +28,20 @@ public class AuthController {
     private final AuthService authService;
     private final AppProperties appProperties;
 
-    @GetMapping("/csrf")
-    @Operation(summary = "Issue CSRF token cookie for SPA clients")
-    public ResponseEntity<ApiResponse<Map<String, String>>> getCsrfToken(CsrfToken csrfToken) {
-        return ResponseEntity.ok(ApiResponse.ok(Map.of(
-                "headerName", csrfToken.getHeaderName(),
-                "token", csrfToken.getToken()
-        )));
-    }
+   
+@GetMapping("/csrf")
+public ResponseEntity<ApiResponse<Map<String, String>>> getCsrfToken(
+        CsrfToken csrfToken
+) {
+    return ResponseEntity.ok(
+            ApiResponse.ok(
+                    Map.of(
+                            "headerName", csrfToken.getHeaderName(),
+                            "token", csrfToken.getToken()
+                    )
+            )
+    );
+}
 
     @PostMapping("/register")
     @Operation(summary = "Register a new student account and send verification email")
